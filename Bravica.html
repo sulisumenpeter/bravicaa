@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bravica - Digital Tools for African Freelancers & Small Businesses</title>
+    <meta name="description" content="Affordable digital tools for African freelancers and small businesses to grow their online presence and get paid faster.">
+    
+    
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FF4D4D',
+                        accent: '#FFFFFF',
+                        dark: '#000000',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS -->
+    <style>
+        body {
+            scroll-behavior: smooth;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #FF4D4D 0%, #B33333 100%);
+        }
+        
+        .service-card {
+            transition: all 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25D366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.2);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+        
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+        
+        .mobile-menu {
+            transition: all 0.3s ease;
+        }
+        
+        .backdrop-blur-sm {
+            backdrop-filter: blur(8px);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Navigation -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white font-bold">
+                        <span class="text-xs"></span>
+                    </div>
+                    <span class="text-xl font-bold text-primary">Bravica</span>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#services" class="text-dark hover:text-primary transition duration-300">Services</a>
+                    <a href="#features" class="text-dark hover:text-primary transition duration-300">Features</a>
+                    <a href="#testimonials" class="text-dark hover:text-primary transition duration-300">Testimonials</a>
+                    <a href="#pricing" class="text-dark hover:text-primary transition duration-300">Pricing</a>
+                </nav>
+                
+                <!-- Auth Buttons -->
+                <div class="flex items-center space-x-4">       
+                    <a href="#start" class="px-4 py-2 rounded-md bg-primary text-accent hover:bg-opacity-90 transition duration-300">Get Started</a>
+                    
+                    <!-- Mobile Menu Button -->
+                    <button id="mobile-menu-button" class="md:hidden text-dark focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Navigation -->
+            <div id="mobile-menu" class="hidden md:hidden mobile-menu absolute left-0 w-full bg-white shadow-lg px-4 py-2">
+                <div class="flex flex-col space-y-4 py-4">
+                    <a href="#services" class="text-dark hover:text-primary transition duration-300">Services</a>
+                    <a href="#features" class="text-dark hover:text-primary transition duration-300">Features</a>
+                    <a href="#testimonials" class="text-dark hover:text-primary transition duration-300">Testimonials</a>
+                    <a href="#pricing" class="text-dark hover:text-primary transition duration-300">Pricing</a>
+                    <a href="#" class="text-dark hover:text-primary transition duration-300">Login</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white">
+        <div class="container mx-auto px-4 py-20 md:py-32">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-12 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-4 leading-tight">Be Professional. Be Seen.  Be Paid.</h1>
+                    <p class="text-lg mb-8 opacity-90">Affordable digital tools for African freelancers and small businesses to grow their online presence and get paid faster.Get everything delivered to you in 48hrs.</p>
+                    <div class="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4">
+                        <a href="#start" class="px-8 py-3 bg-accent text-dark font-semibold rounded-md hover:bg-opacity-90 transition duration-300 text-center">Start Now</a>
+                        <a href="#services" class="px-8 py-3 bg-white bg-opacity-10 border border-white border-opacity-30 rounded-md hover:bg-opacity-20 transition duration-300 text-center">Explore Services</a>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2 flex justify-center">
+                    <div class="relative w-full max-w-md">
+                        <div class="absolute -top-6 -left-6 w-32 h-32 bg-accent rounded-full opacity-20"></div>
+                        <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-white rounded-full opacity-10"></div>
+                        <div class="relative bg-white bg-opacity-10 backdrop-blur-sm rounded-xl p-6 border border-white border-opacity-20">
+                            <div class="flex space-x-4 mb-6">
+                                <div class="w-12 h-12 bg-white rounded-lg flex items-center justify-center text-primary">
+                                    <i class="fas fa-globe text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold">Website</h3>
+                                    <p class="text-sm opacity-80">Get your business online in 48hrs.</p>
+                                </div>
+                            </div>
+                            <div class="flex space-x-4 mb-6">
+                                <div class="w-12 h-12 bg-white rounded-lg flex items-center justify-center text-primary">
+                                    <i class="fas fa-receipt text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold">Digital Tools</h3>
+                                    <p class="text-sm opacity-80">Digital tools to position you professionally.</p>
+                                </div>
+                            </div>
+                            <div class="flex space-x-4">
+                                <div class="w-12 h-12 bg-white rounded-lg flex items-center justify-center text-primary">
+                                    <i class="fas fa-share-alt text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold">Ads & Social Media Pack</h3>
+                                    <p class="text-sm opacity-80">Ready-to-post content for your brand's visibility.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-dark mb-4">Powerful Tools for Your Business</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Everything you need to establish and grow your digital presence at an affordable price.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="service-card bg-white rounded-xl shadow-md overflow-hidden">
+                    <div class="p-6">
+                        <div class="w-16 h-16 bg-primary bg-opacity-10 rounded-lg flex items-center justify-center text-primary mb-4">
+                            <i class="fas fa-globe text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-dark mb-2">One-Page Website</h3>
+                        <p class="text-gray-600 mb-4">Get a professional website in 48hrs. Mobile-friendly and SEO optimized.</p>
+                        <div class="flex items-center text-sm text-primary">
+                            <span>Get Started</span>
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="service-card bg-white rounded-xl shadow-md overflow-hidden">
+                    <div class="p-6">
+                        <div class="w-16 h-16 bg-primary bg-opacity-10 rounded-lg flex items-center justify-center text-primary mb-4">
+                            <i class="fas fa-receipt text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-dark mb-2">Invoice Generator</h3>
+                        <p class="text-gray-600 mb-4">Create professional invoices and receipts with your branding. Download as PDF.</p>
+                        <div class="flex items-center text-sm text-primary">
+                            <span>Get Started</span>
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="service-card bg-white rounded-xl shadow-md overflow-hidden">
+                    <div class="p-6">
+                        <div class="w-16 h-16 bg-primary bg-opacity-10 rounded-lg flex items-center justify-center text-primary mb-4">
+                            <i class="fas fa-share-alt text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-dark mb-2">Ads & Social Media Pack</h3>
+                        <p class="text-gray-600 mb-4">AI-generated captions and templates for your social media. 10 ready-to-post designs.Ads to boost your brand's visibility.</p>
+                        <div class="flex items-center text-sm text-primary">
+                            <span>Get Started</span>
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="service-card bg-white rounded-xl shadow-md overflow-hidden">
+                    <div class="p-6">
+                        <div class="w-16 h-16 bg-primary bg-opacity-10 rounded-lg flex items-center justify-center text-primary mb-4">
+                            <i class="fas fa-id-card text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-dark mb-2">Digital Business Card</h3>
+                        <p class="text-gray-600 mb-4">Create a shareable digital business card with your contact details and social links.</p>
+                        <div class="flex items-center text-sm text-primary">
+                            <span>Get Started</span>
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service 5 -->
+                <div class="service-card bg-white rounded-xl shadow-md overflow-hidden">
+                    <div class="p-6">
+                        <div class="w-16 h-16 bg-primary bg-opacity-10 rounded-lg flex items-center justify-center text-primary mb-4">
+                            <i class="fas fa-calculator text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-dark mb-2">Business Calculators</h3>
+                        <p class="text-gray-600 mb-4">Freelancer rate calculator, expense tracker, and simple inventory management.</p>
+                        <div class="flex items-center text-sm text-primary">
+                            <span>Get Started</span>
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service 6 -->
+                <div class="service-card bg-white rounded-xl shadow-md overflow-hidden">
+                    <div class="p-6">
+                        <div class="w-16 h-16 bg-primary bg-opacity-10 rounded-lg flex items-center justify-center text-primary mb-4">
+                            <i class="fas fa-palette text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-dark mb-2">Flyer & Poster Maker</h3>
+                        <p class="text-gray-600 mb-4">AI-driven flyer builder for promotions and announcements. Customizable designs.</p>
+                        <div class="flex items-center text-sm text-primary">
+                            <span>Get Started</span>
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-dark mb-4">Why Choose Bravica?</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Designed specifically for African freelancers and small businesses.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition duration-300">
+                    <div class="w-14 h-14 bg-primary bg-opacity-10 rounded-lg flex items-center justify-center text-primary mb-6">
+                        <i class="fas fa-money-bill-wave text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-dark mb-3">Affordable Pricing</h3>
+                    <p class="text-gray-600">Only ₦3,000 (~$2) per service. No hidden fees or subscriptions.</p>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition duration-300">
+                    <div class="w-14 h-14 bg-primary bg-opacity-10 rounded-lg flex items-center justify-center text-primary mb-6">
+                        <i class="fas fa-mobile-alt text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-dark mb-3">Mobile-First</h3>
+                    <p class="text-gray-600">Optimized for smartphones since most users access the internet via mobile.</p>
+                </div>
+                
+                <!-- Feature 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition duration-300">
+                    <div class="w-14 h-14 bg-primary bg-opacity-10 rounded-lg flex items-center justify-center text-primary mb-6">
+                        <i class="fas fa-bolt text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-dark mb-3">Instant Results</h3>
+                    <p class="text-gray-600">Get your website, invoices, or social media content in 48hrs, not days.</p>
+                </div>
+                
+                <!-- Feature 4 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition duration-300">
+                    <div class="w-14 h-14 bg-primary bg-opacity-10 rounded-lg flex items-center justify-center text-primary mb-6">
+                        <i class="fas fa-lock text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-dark mb-3">Secure & Private</h3>
+                    <p class="text-gray-600">Your data is encrypted and protected. We don't sell your information.</p>
+                </div>
+                
+                <!-- Feature 5 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition duration-300">
+                    <div class="w-14 h-14 bg-primary bg-opacity-10 rounded-lg flex items-center justify-center text-primary mb-6">
+                        <i class="fas fa-headset text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-dark mb-3">Local Support</h3>
+                    <p class="text-gray-600">Dedicated support team that understands African business challenges.</p>
+                </div>
+                
+                <!-- Feature 6 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition duration-300">
+                    <div class="w-14 h-14 bg-primary bg-opacity-10 rounded-lg flex items-center justify-center text-primary mb-6">
+                        <i class="fas fa-cloud-download-alt text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-dark mb-3">Easy Downloads</h3>
+                    <p class="text-gray-600">Download your files or share directly via WhatsApp, email, or link.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-dark mb-4">What Our Users Say</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Real stories from African freelancers and business owners.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-gray-50 p-8 rounded-xl hover:shadow-md transition duration-300">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-primary bg-opacity-10 flex items-center justify-center text-primary font-bold mr-4">
+                            A
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Adebayo</h4>
+                            <p class="text-sm text-gray-500">Freelance Photographer, Lagos</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">"The website helped me showcase my portfolio professionally. I got 3 new clients in the first week!"</p>
+                    <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-gray-50 p-8 rounded-xl hover:shadow-md transition duration-300">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-primary bg-opacity-10 flex items-center justify-center text-primary font-bold mr-4">
+                            F
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Fatima</h4>
+                            <p class="text-sm text-gray-500">Fashion Designer, Accra</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">"The Ads & social media pack saved me hours of work. Now I can focus on my designs while keeping my Instagram active."</p>
+                    <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-gray-50 p-8 rounded-xl hover:shadow-md transition duration-300">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-primary bg-opacity-10 flex items-center justify-center text-primary font-bold mr-4">
+                            K
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Kwame</h4>
+                            <p class="text-sm text-gray-500">IT Consultant, Nairobi</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">"Professional invoices make me look more established. Clients take me more seriously now and payments are faster."</p>
+                    <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-16 bg-primary text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Simple, Transparent Pricing</h2>
+                <p class="text-lg opacity-90 max-w-2xl mx-auto">Pay per service with no subscriptions. Start with one tool and add more as you grow.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <!-- Pricing Card 1 -->
+                <div class="bg-white bg-opacity-10 backdrop-blur-sm rounded-xl p-8 border border-white border-opacity-20 hover:border-opacity-40 transition duration-300">
+                    <h3 class="text-xl font-semibold mb-4">Basic Service</h3>
+                    <div class="mb-6">
+                        <span class="text-4xl font-bold">₦3,000</span>
+                        <span class="opacity-80"> / one-time</span>
+                        <div class="text-sm mt-2 opacity-80">
+                            ≈ $2 | R35 | GH₵25 | KSh250
+                        </div>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-accent mr-2"></i>
+                            <span>1 Digital Tool</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-accent mr-2"></i>
+                            <span>Instant Download</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-accent mr-2"></i>
+                            <span>Basic Customization</span>
+                        </li>
+                    </ul>
+                    <a href="#start" class="block w-full py-3 bg-accent text-dark font-semibold rounded-md hover:bg-opacity-90 transition duration-300 text-center">Choose Service</a>
+                </div>
+                
+                <!-- Pricing Card 2 -->
+                <div class="bg-white bg-opacity-10 backdrop-blur-sm rounded-xl p-8 border border-white border-opacity-20 hover:border-opacity-40 transition duration-300">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-xl font-semibold">Bundle Pack</h3>
+                        <span class="bg-accent text-dark text-xs font-bold px-2 py-1 rounded">Popular</span>
+                    </div>
+                    <div class="mb-6">
+                        <span class="text-4xl font-bold">₦7,500</span>
+                        <span class="opacity-80"> / one-time</span>
+                        <div class="text-sm mt-2 opacity-80">
+                            ≈ $5 | R90 | GH₵60 | KSh600
+                        </div>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-accent mr-2"></i>
+                            <span>3 Digital Tools</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-accent mr-2"></i>
+                            <span>Save 15%</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-accent mr-2"></i>
+                            <span>Advanced Customization</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-accent mr-2"></i>
+                            <span>Priority Support</span>
+                        </li>
+                    </ul>
+                    <a href="#start" class="block w-full py-3 bg-accent text-dark font-semibold rounded-md hover:bg-opacity-90 transition duration-300 text-center">Get Bundle</a>
+                </div>
+                
+                <!-- Pricing Card 3 -->
+                <div class="bg-white bg-opacity-10 backdrop-blur-sm rounded-xl p-8 border border-white border-opacity-20 hover:border-opacity-40 transition duration-300">
+                    <h3 class="text-xl font-semibold mb-4">Full Suite</h3>
+                    <div class="mb-6">
+                        <span class="text-4xl font-bold">₦12,000</span>
+                        <span class="opacity-80"> / one-time</span>
+                        <div class="text-sm mt-2 opacity-80">
+                            ≈ $8 | R140 | GH₵100 | KSh1,000
+                        </div>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-accent mr-2"></i>
+                            <span>All 6 Digital Tools</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-accent mr-2"></i>
+                            <span>Save 30%</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-accent mr-2"></i>
+                            <span>Premium Customization</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-accent mr-2"></i>
+                            <span>Dedicated Account Manager</span>
+                        </li>
+                    </ul>
+                    <a href="#start" class="block w-full py-3 bg-accent text-dark font-semibold rounded-md hover:bg-opacity-90 transition duration-300 text-center">Get Full Suite</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="start" class="py-16 bg-accent">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-lg overflow-hidden">
+                <div class="md:flex">
+                    <div class="md:w-1/2 p-8 md:p-12">
+                        <h2 class="text-2xl font-bold text-dark mb-4">Ready to Grow Your Business?</h2>
+                        <p class="text-gray-600 mb-6">Select the service you need and get started in minutes.</p>
+                        
+                        <form class="space-y-4">
+                            <div>
+                                <label class="block text-gray-700 mb-2">What service do you need?</label>
+                                <select class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary focus:ring-primary transition duration-300">
+                                    <option>Select a service</option>
+                                    <option>One-Page Website</option>
+                                    <option>Invoice Generator</option>
+                                    <option>Social Media Pack</option>
+                                    <option>Digital Business Card</option>
+                                    <option>Business Calculators</option>
+                                    <option>Flyer & Poster Maker</option>
+                                </select>
+                            </div>
+                            
+                            <div>
+                                <label class="block text-gray-700 mb-2">Your Email</label>
+                                <input type="email" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary focus:ring-primary transition duration-300" placeholder="you@example.com">
+                            </div>
+                            
+                            <button type="submit" class="w-full py-3 bg-primary text-accent font-semibold rounded-md hover:bg-opacity-90 transition duration-300">Continue</button>
+                        </form>
+                    </div>
+                    <div class="md:w-1/2 bg-primary text-white p-8 md:p-12 flex items-center">
+                        <div>
+                            <h3 class="text-xl font-semibold mb-4">Join Thousands of African Freelancers & Entrepreneurs</h3>
+                            <ul class="space-y-3 mb-6">
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-accent mr-2"></i>
+                                    <span>No technical skills needed</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-accent mr-2"></i>
+                                    <span>Mobile-friendly tools</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-accent mr-2"></i>
+                                    <span>Pay once, use forever</span>
+                                </li>
+                            </ul>
+                            <div class="flex items-center space-x-3">
+                                <div class="flex -space-x-2">
+                                    <img src="https://randomuser.me/api/portraits/women/12.jpg" class="w-10 h-10 rounded-full border-2 border-white" alt="User">
+                                    <img src="https://randomuser.me/api/portraits/men/32.jpg" class="w-10 h-10 rounded-full border-2 border-white" alt="User">
+                                    <img src="https://randomuser.me/api/portraits/women/45.jpg" class="w-10 h-10 rounded-full border-2 border-white" alt="User">
+                                </div>
+                                <span class="text-sm opacity-90">Trusted by 5,000+ businesses</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center text-white font-bold">
+                            <span class="text-xs"></span>
+                        </div>
+                        <span class="text-lg font-bold">Bravica</span>
+                    </div>
+                    <p class="text-gray-400 mb-4">Digital tools for African freelancers and small businesses.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div> 
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Website Generator</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Invoice Maker</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Ads & Social Media Pack</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Business Card</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">About Us</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Careers</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Blog</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Support</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Help Center</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Privacy Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Terms of Service</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-gray-800 text-center text-gray-400">
+                <p>© 2023 Bravica. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/2348123456789" class="whatsapp-float" target="_blank" aria-label="Chat with us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Mobile Menu Toggle
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            mobileMenuButton.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+            });
+            
+            // Close mobile menu when clicking outside
+            document.addEventListener('click', function(event) {
+                if (!mobileMenu.contains(event.target) && !mobileMenuButton.contains(event.target)) {
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+            
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
